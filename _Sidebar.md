@@ -12,4 +12,4 @@
 * [Caffeine/Redis](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%BA%90%EC%8B%B1%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%E2%80%90-%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89-%EC%9D%B8%EA%B8%B0-%EA%B2%80%EC%83%89%EC%96%B4-%EC%A1%B0%ED%9A%8C)
 
 ### 최적화
-* [indexing]()
+* [indexing](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%B5%9C%EC%A0%81%ED%99%94-%E2%80%90-%EC%9D%B8%EB%8D%B1%EC%8B%B1)
