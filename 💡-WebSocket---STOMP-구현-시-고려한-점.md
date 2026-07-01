@@ -2,7 +2,7 @@
 
 ---
 
-## 1. WebSocket과 HTTP의 차이는 무엇이고, 왜 채팅에는 WebSocket을 사용할까?
+## 1. WebSocket과 HTTP의 차이
 
 ### 🌐 HTTP vs WebSocket 비교표
 
@@ -19,7 +19,7 @@ HTTP 기반으로 실시간 채팅을 구현하려면 클라이언트가 1초마
 
 ---
 
-## 2. 순수 WebSocket만으로 구현할 때 불편한 점은 무엇이고, STOMP를 적용하면 어떤 점이 개선되는가?
+## 2. 순수 WebSocket과 STOMP 적용의 차이
 
 ### ⚠️ 순수 WebSocket(`WebSocketHandler`) 구현 시의 한계점
 순수 WebSocket은 단순히 **"바이트 스트림이나 텍스트 문자열을 파이프라인으로 실어 나르는 표준"**일 뿐, 메시지의 **규격(포맷)**이나 **라우팅 메커니즘**이 전혀 없습니다. 따라서 직접 구현할 경우 다음과 같은 고충이 발생합니다:
@@ -49,7 +49,7 @@ graph LR
 
 ---
 
-## 3. STOMP의 `SUBSCRIBE`, `SEND` 명령은 각각 어떤 역할을 하는가?
+## 3. STOMP의 `SUBSCRIBE`, `SEND`의 역할
 
 STOMP 프레임은 크게 명령(Command), 헤더(Header), 본문(Body)으로 구성됩니다. 그중 핵심인 두 명령의 역할은 다음과 같습니다.
 
