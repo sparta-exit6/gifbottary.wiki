@@ -6,6 +6,7 @@
 * [WebSocket/STOMP](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-WebSocket---STOMP-%EA%B5%AC%ED%98%84-%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%A0%90)
 * [Chat Domain](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%B1%84%ED%8C%85-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%84%A4%EA%B3%84-%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%A0%90)
 * [Chat Room Management](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%B1%84%ED%8C%85%EB%B0%A9-%EA%B4%80%EB%A6%AC-%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%A0%90)
+* [Redis Pub/Sub](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-Redis-Pub-Sub-%EC%A0%81%EC%9A%A9-%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%A0%90)
 
 ### 동시성 제어
 * [Coupon Domain - Pessimistic Lock](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%84%A0%EC%B0%A9%EC%88%9C-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%E2%80%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4)
