@@ -15,6 +15,6 @@
 * [Redis Cache 적용 전후 검색 API 성능 분석](https://github.com/sparta-exit6/gifbottary/wiki/Redis-Cache-%EC%A0%81%EC%9A%A9-%EC%A0%84%ED%9B%84-%EA%B2%80%EC%83%89-API-%EC%84%B1%EB%8A%A5-%EB%B6%84%EC%84%9D)
 
 ### 최적화
-* [indexing](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%B5%9C%EC%A0%81%ED%99%94-%E2%80%90-%EC%9D%B8%EB%8D%B1%EC%8B%B1)
+* [Indexing](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%B5%9C%EC%A0%81%ED%99%94-%E2%80%90-%EC%9D%B8%EB%8D%B1%EC%8B%B1)
 
 ## 트러블슈팅
