@@ -86,15 +86,4 @@ graph TB
 | **Frontend** | Vanilla JavaScript, HTML5, CSS3 |
 | **Build & Test** | Gradle, JUnit 5, Mockito |
 
----
-
-## 📚 깃허브 위키 목차 바로가기
-
-저희 **6번출구** 팀이 개발하면서 깊이 있게 고민하고 최적화한 기술 아키텍처 및 트러블슈팅 문서를 아래 링크에서 확인하실 수 있습니다.
-
-* [💡 WebSocket + STOMP 구현 시 고려한 점](https://github.com/sparta-exit6/gifbottary/wiki/WebSocket-and-STOMP)
-* [💡 채팅 도메인 설계 시 고려한 점 (엔티티 매핑, 커서 페이징, Unread Count)](https://github.com/sparta-exit6/gifbottary/wiki/Chat-Domain-Design)
-* [💡 채팅방 관리 시 고려한 점 (STOMP 인터셉터 인증, 라우팅, 단절 복구, 하트비트)](https://github.com/sparta-exit6/gifbottary/wiki/Chat-Room-Management)
-* [💡 Redis Pub/Sub 적용 시 고려해볼 것 (캐시 비교, 다중 서버 중계, 유실 방어)](https://github.com/sparta-exit6/gifbottary/wiki/Redis-PubSub-Architecture)
-
 
