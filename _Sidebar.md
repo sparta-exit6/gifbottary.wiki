@@ -13,3 +13,5 @@
 
 ### 최적화
 * [indexing](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%92%A1-%EC%B5%9C%EC%A0%81%ED%99%94-%E2%80%90-%EC%9D%B8%EB%8D%B1%EC%8B%B1)
+
+## 트러블슈팅
