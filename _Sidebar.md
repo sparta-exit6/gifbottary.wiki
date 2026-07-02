@@ -20,3 +20,4 @@
 
 ## 트러블슈팅
 * [Chat Domain - ERD](https://github.com/sparta-exit6/gifbottary/wiki/%F0%9F%9A%A8-%5BTroubleshooting%5D-%EC%95%88-%EC%9D%BD%EC%9D%80-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%88%98(Unread-Count)-%EA%B4%80%EB%A6%AC-%EB%B0%8F-%EC%9D%BD%EC%9D%8C-%EC%B2%98%EB%A6%AC-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%84%A4%EA%B3%84)
+* [Pessimistic Lock - K6 Test]()
