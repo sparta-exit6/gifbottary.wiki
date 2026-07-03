@@ -82,7 +82,7 @@ graph TB
 | **Security & Auth** | Spring Security, JWT (JSON Web Token) |
 | **Realtime & Messaging**| WebSocket, STOMP, Redis Pub/Sub |
 | **Database & Cache** | MySQL 8.0, Spring Data Redis, HikariCP |
-| **External API** | PortOne (아임포트) 결제 API |
+| **External API** | PortOne 결제 API |
 | **Frontend** | Vanilla JavaScript, HTML5, CSS3 |
 | **Build & Test** | Gradle, JUnit 5, Mockito |
 
